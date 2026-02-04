@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安吉勇创颜料有限公司 - 专业颜料供应商与技术解决方案</title>
+    <script src="https://image.uc.cn/s/uae/g/3n/mos-production/fontawesome-free-7.1.0-web/js/all.min.js"></script>
+    <script src="https://image.uc.cn/s/uae/g/3n/mos-production/0915/3.4.17.js"></script>
+    <style>
+        /* 自定义CSS - 使用BEM命名法防止冲突 */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(75, 0, 130, 0.85) 0%, rgba(25, 25, 112, 0.9) 100%);
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://agent.qianwen.com/mos/c693762b046041bba6445b98ec2a0da6/29f55c3d7cefd4b047841d362b4f99b8');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.15;
+            z-index: 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .color-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid;
+        }
+        
+        .color-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+            border-top: 4px solid #3b82f6;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+        
+        .timeline-container {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, #3b82f6, #8b5cf6);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -36px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: #3b82f6;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #3b82f6;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                min-height: 70vh;
+                padding-top: 80px;
+            }
+            
+            .timeline-container {
+                padding-left: 20px;
+            }
+            
+            .timeline-item::before {
+                left: -26px;
+            }
+        }
+    </style>
+<script>
+!(function(j,a,g){j.__itrace_conf = {bid: 'kt40h0wl-koyh4af8',rel: '', uid: '734e7c75-c243-4a1d-ab22-b66a8631d51b' ,  spa: true, plugins:['jserror','interface','perf','resource','flow','blank']};var b = a.createElement("script");var d = a.getElementsByTagName("script")[0];b.type = "text/javascript";b.crossorigin = true;b.async = true;b.onload = function(){j.__itrace && j.__itrace.setReady()};d.parentNode.insertBefore(b,d);b.src = g})(window, document, "https://g.alicdn.com/woodpeckerx/itrace-next/itrace.iife.js")
+</script>
+</head>
+<body class="font-sans text-gray-800">
+    <!-- 导航栏 -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4">
+            <nav class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-r from-purple-600 to-blue-600 flex items-center justify-center mr-3">
+                        <i class="fas fa-palette text-white text-xl"></i>
+                    </div>
+                    <a href="#" class="text-2xl font-bold text-gray-900">勇创颜料</a>
+                </div>
+                
+                <!-- 桌面导航 -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium transition">首页</a>
+                    <a href="#products" class="text-gray-700 hover:text-blue-600 font-medium transition">产品中心</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium transition">服务介绍</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium transition">关于我们</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium transition">联系我们</a>
+                </div>
+                
+                <!-- 移动端菜单按钮 -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </nav>
+            
+            <!-- 移动端菜单 -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t mt-2 py-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 font-medium transition px-4">首页</a>
+                    <a href="#products" class="text-gray-700 hover:text-blue-600 font-medium transition px-4">产品中心</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium transition px-4">服务介绍</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium transition px-4">关于我们</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium transition px-4">联系我们</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 首页 Hero 区域 -->
+    <section id="home" class="hero-section">
+        <div class="container mx-auto px-4 hero-content">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+                    专业颜料解决方案
+                    <span class="block text-blue-300 mt-2">创造色彩无限可能</span>
+                </h1>
+                <p class="text-xl text-gray-200 mb-8">
+                    安吉勇创颜料有限公司专注于高品质颜料、染料及化工产品的研发、生产与销售，为家具、涂料、塑料制品等行业提供全面的色彩解决方案。
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#products" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-8 rounded-lg transition duration-300 transform hover:-translate-y-1">
+                        查看产品 <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#contact" class="bg-transparent border-2 border-white hover:bg-white/20 text-white font-medium py-3 px-8 rounded-lg transition duration-300">
+                        联系我们
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司简介 -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">安吉勇创颜料有限公司</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    我们是一家专业从事颜料销售、技术服务及化工产品推广的现代化企业，致力于为客户提供高品质、环保、创新的色彩解决方案。
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 text-center">
+                    <div class="service-icon bg-blue-100 text-blue-600">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">经营范围</h3>
+                    <ul class="text-gray-600 text-left space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>颜料、染料销售</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>技术服务与开发</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>化工产品销售</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>家具及零配件销售</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>塑料制品销售</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 text-center">
+                    <div class="service-icon bg-purple-100 text-purple-600">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">所属行业</h3>
+                    <p class="text-gray-600 mb-4">
+                        涂料、油墨、颜料及类似产品制造
+                    </p>
+                    <div class="mt-6">
+                        <div class="flex items-center justify-center mb-2">
+                            <div class="w-3 h-3 rounded-full bg-blue-500 mr-2"></div>
+                            <span class="text-gray-700">工业涂料</span>
+                        </div>
+                        <div class="flex items-center justify-center mb-2">
+                            <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+                            <span class="text-gray-700">装饰涂料</span>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <div class="w-3 h-3 rounded-full bg-red-500 mr-2"></div>
+                            <span class="text-gray-700">特种颜料</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 text-center">
+                    <div class="service-icon bg-amber-100 text-amber-600">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">核心价值</h3>
+                    <p class="text-gray-600 mb-4">
+                        我们以专业的技术、可靠的品质和卓越的服务，为客户创造持久的价值。
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-leaf text-green-500 mr-2"></i>
+                            <span class="text-gray-700">环保可持续</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-flask text-blue-500 mr-2"></i>
+                            <span class="text-gray-700">技术创新</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-handshake text-purple-500 mr-2"></i>
+                            <span class="text-gray-700">客户共赢</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示 -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">产品中心</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    我们提供多样化的颜料、染料及化工产品，适用于家具、涂料、塑料等多个行业领域
+                </p>
+            </div>
+            
+            <!-- 产品分类 -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">产品分类</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border border-blue-100">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-blue-500 flex items-center justify-center mr-3">
+                                <i class="fas fa-paint-roller text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-gray-900">颜料类</h4>
+                        </div>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• 有机颜料</li>
+                            <li>• 无机颜料</li>
+                            <li>• 特种颜料</li>
+                            <li>• 色浆</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-green-50 to-emerald-50 p-6 rounded-xl border border-green-100">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-green-500 flex items-center justify-center mr-3">
+                                <i class="fas fa-vial text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-gray-900">染料类</h4>
+                        </div>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• 分散染料</li>
+                            <li>• 活性染料</li>
+                            <li>• 酸性染料</li>
+                            <li>• 直接染料</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-amber-50 to-orange-50 p-6 rounded-xl border border-amber-100">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-amber-500 flex items-center justify-center mr-3">
+                                <i class="fas fa-industry text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-gray-900">化工产品</h4>
+                        </div>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• 树脂</li>
+                            <li>• 助剂</li>
+                            <li>• 溶剂</li>
+                            <li>• 填充料</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-xl border border-purple-100">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 rounded-lg bg-purple-500 flex items-center justify-center mr-3">
+                                <i class="fas fa-couch text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-bold text-gray-900">家具相关</h4>
+                        </div>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• 家具涂料</li>
+                            <li>• 家具零配件</li>
+                            <li>• 塑料制品</li>
+                            <li>• 装饰材料</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 产品展示网格 -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">主打产品展示</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- 产品卡片 1 -->
+                    <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://agent.qianwen.com/mos/c693762b046041bba6445b98ec2a0da6/4961574afad999d78c4a2fd4baf1846a" alt="六罐不同颜色的颜料包装实拍图：展示工业级颜料产品包装，适用于产品目录" class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">工业级颜料系列</h4>
+                            <p class="text-gray-600 mb-4">
+                                提供多种颜色选择，适用于塑料、涂料、油墨等行业，具有优异的分散性和着色力。
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-blue-600 font-medium">了解更多</span>
+                                <i class="fas fa-chevron-right text-blue-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 产品卡片 2 -->
+                    <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="https://agent.qianwen.com/mos/c693762b046041bba6445b98ec2a0da6/a504f4b312abf84253890a9998c996dd" alt="环保水性颜料产品展示：蓝色和绿色水性颜料样品，适用于家具涂装，低VOC环保配方" class="w-full h-full object-contain p-4">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">环保水性颜料</h4>
+                            <p class="text-gray-600 mb-4">
+                                低VOC排放，符合环保标准，适用于家具、玩具等对环保要求高的产品涂装。
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-blue-600 font-medium">了解更多</span>
+                                <i class="fas fa-chevron-right text-blue-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 产品卡片 3 -->
+                    <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                        <div class="h-48 overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="https://agent.qianwen.com/mos/c693762b046041bba6445b98ec2a0da6/78a03df91184e1f21637e1bb3759efa6" alt="家具专用色浆产品展示：红木色、胡桃木色、白色色浆样品，适用于实木家具着色和修复" class="w-full h-full object-contain p-4">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-bold text-gray-900 mb-2">家具专用色浆</h4>
+                            <p class="text-gray-600 mb-4">
+                                专为家具行业设计的色浆系列，色彩丰富，附着力强，耐候性好。
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-blue-600 font-medium">了解更多</span>
+                                <i class="fas fa-chevron-right text-blue-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 色卡展示 -->
+            <div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">标准色卡参考</h3>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="md:w-2/3 mb-6 md:mb-0">
+                            <p class="text-gray-600 mb-4">
+                                我们提供PANTONE、RAL、DIC等多种标准色卡系统，满足不同行业的色彩需求。以下是高级灰系列色卡参考：
+                            </p>
+                            <div class="grid grid-cols-5 gap-2 mb-4">
+                                <div class="h-10 rounded" style="background-color: #F5F5F5; border: 1px solid #E5E5E5;"></div>
+                                <div class="h-10 rounded" style="background-color: #E0E0E0; border: 1px solid #D0D0D0;"></div>
+                                <div class="h-10 rounded" style="background-color: #BDBDBD; border: 1px solid #ADADAD;"></div>
+                                <div class="h-10 rounded" style="background-color: #9E9E9E; border: 1px solid #8E8E8E;"></div>
+                                <div class="h-10 rounded" style="background-color: #757575; border: 1px solid #656565;"></div>
+                            </div>
+                            <a href="https://www.pantoneshop.cn/home/Color/search/id/44843/gid/6" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                                查看更多色卡 <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                        <div class="md:w-1/3 flex justify-center">
+                            <div class="w-48 h-48 rounded-lg overflow-hidden border border-gray-300 shadow-md">
+                                <img src="https://agent.qianwen.com/mos/c693762b046041bba6445b98ec2a0da6/3de1ef741a66fb5449d6651f3ce62806" alt="高级灰颜料色卡，包含多种颜色的色块与对应编号和名称：展示标准色卡设计，用于客户色彩选择和匹配" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务介绍 -->
+    <section id="services" class="py-16 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">服务介绍</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    我们提供全方位的技术服务和解决方案，从产品选型到应用技术支持，为客户创造最大价值
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 服务 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-flask text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">技术开发与咨询</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        我们拥有专业的技术团队，为客户提供颜料应用技术开发、配方优化、工艺改进等全方位的技术咨询服务。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>定制化配方开发</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>工艺技术优化</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>应用问题诊断</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 服务 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 rounded-full bg-purple-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-exchange-alt text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">技术交流与转让</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        我们积极推动行业技术交流，并通过技术转让帮助客户提升生产能力和产品竞争力。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>技术培训与研讨会</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>专利技术授权</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>生产工艺转让</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 服务 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 rounded-full bg-green-100 flex items-center justify-center mr-4">
+                            <i class="fas fa-headset text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">技术支持与推广</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        我们提供全面的售前、售中、售后服务，包括产品测试、应用指导、问题解决等，确保客户顺利使用产品。
+                    </p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>应用技术支持</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>现场指导服务</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>市场推广支持</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- 技术参数示例 -->
+            <div class="mt-16 bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden">
+                <div class="bg-gradient-to-r from-blue-600 to-purple-600 p-6">
+                    <h3 class="text-2xl font-bold text-white">典型产品技术参数</h3>
+                    <p class="text-blue-100">以下是有机颜料典型技术参数示例，所有产品均提供详细技术数据表</p>
+                </div>
+                <div class="p-6 overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">参数类别</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">测试项目</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">标准要求</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-700 uppercase tracking-wider">测试方法</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-900 font-medium">物理性质</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">密度</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">1.2-1.8 g/cm³</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">GB/T 1713</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="px-4 py-3 text-sm text-gray-900 font-medium">牢度性能</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">耐光性</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">6-7级</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">GB/T 8427</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 text-sm text-gray-900 font-medium">应用性能</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">耐温性</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">260°C</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">GB/T 1735</td>
+                            </tr>
+                            <tr class="bg-gray-50">
+                                <td class="px-4 py-3 text-sm text-gray-900 font-medium">环保指标</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">重金属含量</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">符合RoHS</td>
+                                <td class="px-4 py-3 text-sm text-gray-700">GB/T 26125</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="bg-gray-50 px-6 py-4 text-sm text-gray-500">
+                    <i class="fas fa-info-circle text-blue-500 mr-2"></i> 注：以上为典型参数，具体产品参数以技术数据表为准
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">关于我们</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    安吉勇创颜料有限公司致力于成为行业领先的颜料解决方案提供商，以技术创新驱动发展，以客户满意为宗旨
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">公司发展历程</h3>
+                    <div class="timeline-container">
+                        <div class="timeline-item">
+                            <h4 class="text-xl font-bold text-gray-800 mb-2">公司成立</h4>
+                            <p class="text-gray-600">专注于颜料销售业务，服务本地家具制造企业</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4 class="text-xl font-bold text-gray-800 mb-2">业务拓展</h4>
+                            <p class="text-gray-600">新增染料、化工产品销售，拓展服务范围至涂料、塑料行业</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4 class="text-xl font-bold text-gray-800 mb-2">技术升级</h4>
+                            <p class="text-gray-600">建立技术团队，开展技术开发、咨询、交流等服务</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4 class="text-xl font-bold text-gray-800 mb-2">全面发展</h4>
+                            <p class="text-gray-600">形成颜料销售、技术服务、化工产品、家具配件等多元化业务格局</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-xl border border-blue-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">企业文化与愿景</h3>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                                    <i class="fas fa-bullseye text-blue-600 mr-3"></i> 企业使命
+                                </h4>
+                                <p class="text-gray-600 pl-8">
+                                    为客户提供高品质、环保、创新的色彩解决方案，推动行业技术进步和可持续发展
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                                    <i class="fas fa-eye text-purple-600 mr-3"></i> 企业愿景
+                                </h4>
+                                <p class="text-gray-600 pl-8">
+                                    成为华东地区领先的颜料技术解决方案提供商，在技术研发和市场服务方面建立行业标杆
+                                </p>
+                            </div>
+                            
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-2 flex items-center">
+                                    <i class="fas fa-handshake text-green-600 mr-3"></i> 核心价值观
+                                </h4>
+                                <ul class="text-gray-600 pl-8 space-y-2">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-blue-500 text-xs mt-2 mr-2"></i>
+                                        <span><strong>专业</strong> - 专注颜料领域，深耕专业技术</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-green-500 text-xs mt-2 mr-2"></i>
+                                        <span><strong>创新</strong> - 持续技术研发，推动产品升级</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-purple-500 text-xs mt-2 mr-2"></i>
+                                        <span><strong>责任</strong> - 对环境负责，对社会负责</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-amber-500 text-xs mt-2 mr-2"></i>
+                                        <span><strong>共赢</strong> - 与客户共同成长，创造共享价值</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 环保承诺 -->
+            <div class="mt-16 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl p-8 border border-green-200">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-3/4">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <i class="fas fa-leaf text-green-600 mr-3"></i> 环保承诺与可持续发展
+                        </h3>
+                        <p class="text-gray-700 mb-4">
+                            我们致力于提供环保、安全的颜料产品，所有产品均符合国家环保标准，部分产品通过环保认证。我们积极推广水性颜料、低VOC产品，减少对环境的影响。
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <div class="flex items-center bg-white px-4 py-2 rounded-lg">
+                                <i class="fas fa-recycle text-green-500 mr-2"></i>
+                                <span class="text-gray-700">环保材料</span>
+                            </div>
+                            <div class="flex items-center bg-white px-4 py-2 rounded-lg">
+                                <i class="fas fa-industry text-blue-500 mr-2"></i>
+                                <span class="text-gray-700">清洁生产</span>
+                            </div>
+                            <div class="flex items-center bg-white px-4 py-2 rounded-lg">
+                                <i class="fas fa-check-circle text-purple-500 mr-2"></i>
+                                <span class="text-gray-700">合规认证</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/4 flex justify-center mt-6 md:mt-0">
+                        <div class="w-32 h-32 rounded-full bg-green-100 flex items-center justify-center">
+                            <i class="fas fa-earth-americas text-green-600 text-5xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">联系我们</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    欢迎垂询，我们的专业团队将为您提供全面的产品咨询和技术支持服务
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 联系信息 -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 h-full">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">联系信息</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-gray-900">公司地址</h4>
+                                    <p class="text-gray-600">浙江省湖州市安吉县递铺街道<br>XX路XX号颜料产业园</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-lg bg-green-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone-alt text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-gray-900">联系电话</h4>
+                                    <p class="text-gray-600">0572-XXXXXXX</p>
+                                    <p class="text-gray-600 text-sm">工作日 8:30-17:30</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-lg bg-purple-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-gray-900">电子邮箱</h4>
+                                    <p class="text-gray-600">info@yongchuangpigment.com</p>
+                                    <p class="text-gray-600">sales@yongchuangpigment.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-lg bg-amber-100 flex items-center justify-center mr-4">
+                                    <i class="fas fa-clock text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium text-gray-900">工作时间</h4>
+                                    <p class="text-gray-600">周一至周五：8:30-17:30</p>
+                                    <p class="text-gray-600">周六：9:00-12:00（仅接待预约客户）</p>
+                                    <p class="text-gray-600">周日及法定节假日休息</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-6 border-t border-gray-200">
+                            <h4 class="text-lg font-medium text-gray-900 mb-4">关注我们</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 rounded-full bg-blue-600 hover:bg-blue-700 flex items-center justify-center text-white transition">
+                                    <i class="fab fa-weixin"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-blue-500 hover:bg-blue-600 flex items-center justify-center text-white transition">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-black flex items-center justify-center text-white transition">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 联系表单 -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white p-8 rounded-xl shadow-md border border-gray-100 h-full">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">在线咨询</h3>
+                        <p class="text-gray-600 mb-8">请填写以下表单，我们将在24小时内与您联系</p>
+                        
+                        <form id="contactForm" class="contact-form space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 font-medium mb-2">姓名 *</label>
+                                    <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" required>
+                                </div>
+                                <div>
+                                    <label for="company" class="block text-gray-700 font-medium mb-2">公司名称</label>
+                                    <input type="text" id="company" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="phone" class="block text-gray-700 font-medium mb-2">联系电话 *</label>
+                                    <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" required>
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-700 font-medium mb-2">电子邮箱 *</label>
+                                    <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" required>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="interest" class="block text-gray-700 font-medium mb-2">感兴趣的产品/服务</label>
+                                <select id="interest" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                                    <option value="">请选择...</option>
+                                    <option value="pigment">颜料销售</option>
+                                    <option value="dye">染料销售</option>
+                                    <option value="chemical">化工产品</option>
+                                    <option value="furniture">家具及配件</option>
+                                    <option value="plastic">塑料制品</option>
+                                    <option value="tech">技术服务</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">咨询内容 *</label>
+                                <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" required></textarea>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <input type="checkbox" id="agree" class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500" required>
+                                <label for="agree" class="ml-2 text-gray-700">我同意安吉勇创颜料有限公司收集我的信息用于联系我</label>
+                            </div>
+                            
+                            <button type="submit" class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-medium py-3 px-8 rounded-lg transition duration-300 w-full md:w-auto">
+                                提交咨询 <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </form>
+                        
+                        <div id="formSuccess" class="hidden mt-6 p-4 bg-green-50 border border-green-200 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-green-600 text-xl mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium text-green-800">提交成功！</h4>
+                                    <p class="text-green-700 text-sm">感谢您的咨询，我们将在24小时内与您联系。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 地图占位 -->
+            <div class="mt-12 bg-white rounded-xl shadow-md border border-gray-100 overflow-hidden">
+                <div class="h-64 bg-gradient-to-r from-gray-100 to-gray-200 flex flex-col items-center justify-center">
+                    <i class="fas fa-map-marked-alt text-gray-400 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-medium text-gray-700">公司位置地图</h3>
+                    <p class="text-gray-500 mt-2">浙江省湖州市安吉县递铺街道XX路XX号颜料产业园</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-r from-purple-600 to-blue-600 flex items-center justify-center mr-3">
+                            <i class="fas fa-palette text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">勇创颜料</h3>
+                    </div>
+                    <p class="mb-4">
+                        专业颜料解决方案提供商，致力于为涂料、家具、塑料等行业提供高品质产品和专业技术服务。
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-weibo"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-weixin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">快速链接</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-white transition">首页</a></li>
+                        <li><a href="#products" class="hover:text-white transition">产品中心</a></li>
+                        <li><a href="#services" class="hover:text-white transition">服务介绍</a></li>
+                        <li><a href="#about" class="hover:text-white transition">关于我们</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">联系我们</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">产品类别</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">颜料系列</a></li>
+                        <li><a href="#" class="hover:text-white transition">染料系列</a></li>
+                        <li><a href="#" class="hover:text-white transition">化工产品</a></li>
+                        <li><a href="#" class="hover:text-white transition">家具配件</a></li>
+                        <li><a href="#" class="hover:text-white transition">塑料制品</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">联系方式</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2 text-blue-400"></i>
+                            <span>浙江省湖州市安吉县递铺街道XX路XX号</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-2 text-green-400"></i>
+                            <span>0572-XXXXXXX</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-2 text-purple-400"></i>
+                            <span>info@yongchuangpigment.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="mb-4 md:mb-0 text-sm">
+                        &copy; 2026 安吉勇创颜料有限公司 版权所有
+                    </p>
+                    <div class="flex space-x-6 text-sm">
+                        <a href="#" class="hover:text-white transition">隐私政策</a>
+                        <a href="#" class="hover:text-white transition">使用条款</a>
+                        <a href="#" class="hover:text-white transition">网站地图</a>
+                    </div>
+                </div>
+                
+                <div class="mt-6 text-xs text-gray-500">
+                    <p class="mt-2">经营范围：一般项目：颜料销售；技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；化工产品销售（不含许可类化工产品）；染料销售；家具零配件销售；家具销售；塑料制品销售。</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+        
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // 如果是移动端菜单，点击后关闭菜单
+                if (window.innerWidth < 768) {
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // 联系表单处理
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 简单表单验证
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const agree = document.getElementById('agree').checked;
+            
+            if (!name || !phone || !email || !message || !agree) {
+                alert('请填写所有必填字段并同意隐私条款');
+                return;
+            }
+            
+            // 模拟表单提交
+            const successDiv = document.getElementById('formSuccess');
+            successDiv.classList.remove('hidden');
+            
+            // 重置表单
+            setTimeout(() => {
+                document.getElementById('contactForm').reset();
+                successDiv.classList.add('hidden');
+            }, 5000);
+        });
+        
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+        
+        // 初始化Tailwind配置
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
